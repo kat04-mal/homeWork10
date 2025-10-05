@@ -21,8 +21,8 @@ public class Main {
         float average = (float) sum/inputArray1.length;
         float [] outputArray1 = new float[4];
         outputArray1[0] = sum;
-        outputArray1[1] = min;
-        outputArray1[2] = max;
+        outputArray1[1] = max;
+        outputArray1[2] = min;
         outputArray1[3] = average;
         System.out.println("\nВходной массив:");
         for (int i = 0; i < inputArray1.length; i++){
@@ -92,10 +92,10 @@ public class Main {
         System.out.println("\n\nЗадача 4");
         int[] inputArray4 = {1000, 2000, -500, -400, 1000};
         boolean[] outputArray4 = new  boolean[1];
-        boolean hasDelay = false;
+        boolean hasDelay = true;
         for (int balance : inputArray4){
             if(balance < 0){
-                hasDelay = true;
+                hasDelay = false;
                 break;
             }
         }
